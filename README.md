@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+Kaggle taxi trips data wrangling and analysis"
 ## New York City Taxi Trip Duration
 
 Kaggle playground to predict the total ride duration of taxi trips in New York City. 
