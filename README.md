@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## New York City Taxi Trip Duration
 
 Kaggle playground to predict the total ride duration of taxi trips in New York City. 
@@ -24,3 +25,6 @@ Current Root Mean Squared Logarithmic error : 0.391
 
 Feature importance for RF & XGBoost
 ![Feature importance](https://github.com/alexattia/Data-Science-Projects/blob/master/KaggleTaxiTrip/pic/feat_importance.png)
+=======
+# Keggle-Taxi-Trips
+>>>>>>> 56c2054e5b559d887a247a8e4baddbeaf0882668
